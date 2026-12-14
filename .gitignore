@@ -1,0 +1,11 @@
+data/
+out/
+sep/
+words_*.json
+settings.json
+shorts.zip
+*.mp4
+*.mpg
+*.mkv
+*.wav
+__pycache__/
