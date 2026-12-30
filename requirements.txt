@@ -1,0 +1,7 @@
+internetarchive
+faster-whisper
+demucs
+google-genai
+yt-dlp
+nvidia-cublas-cu12
+nvidia-cudnn-cu12

@@ -1,5 +1,7 @@
 # Shorts Maker
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wilberzoza/shorts-maker/blob/main/shorts_maker.ipynb)
+
 A Google Colab notebook that turns a long video with lots of speech (podcast, interview, lecture, film) into short vertical clips with captions.
 
 ## How it works

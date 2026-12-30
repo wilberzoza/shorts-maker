@@ -1,3 +1,4 @@
+# runtime outputs and media
 data/
 out/
 sep/
@@ -6,6 +7,16 @@ settings.json
 shorts.zip
 *.mp4
 *.mpg
+*.mpeg
 *.mkv
+*.mov
+*.avi
+*.ogv
 *.wav
+*.srt
+
+# secrets and python/notebook noise
+.env
+*.key
 __pycache__/
+.ipynb_checkpoints/
